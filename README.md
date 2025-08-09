@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides UI/UX design expertise and frontend development tools for creating modern, professional user interfaces.
 
+<a href="https://glama.ai/mcp/servers/@reallygood83/ui-expert-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@reallygood83/ui-expert-mcp/badge" alt="UI Expert Server MCP server" />
+</a>
+
 ## Features
 
 🎨 **UI/UX Analysis** - Analyze existing interfaces and get professional improvement recommendations
